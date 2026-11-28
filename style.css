@@ -27,11 +27,3 @@
 .contact-links{display:flex;align-items:center;flex-wrap:wrap;column-gap:24px;row-gap:10px;margin:10px 0 22px}
 .contact-links a{display:inline-block;margin:0;color:#525e49;font-size:14px;text-decoration:none}
 .contact-links a:hover{text-decoration:underline}
-/* Use the high-contrast brand mark on cream surfaces. */
-.brand,.footer-brand>a{display:block;background:url("/assets/logo.svg") center/contain no-repeat}
-.brand{width:170px;height:44px}
-.brand img{visibility:hidden}
-.footer-brand>a{width:160px;height:42px}
-.footer-brand img{visibility:hidden}
-@media(max-width:850px){.brand{width:155px;height:40px}}
-@media(max-width:650px){.brand{width:132px;height:35px}}
